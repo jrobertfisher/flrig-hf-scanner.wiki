@@ -1,6 +1,6 @@
 # Welcome to the flrig-hf-scanner wiki!
 
-## Usage
+## Demo
 [embed youtube video]
 
 ## Setup
