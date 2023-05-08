@@ -13,6 +13,7 @@ Check the FLRig configuration to find the correct port number (12345 by default)
 
 ![image](https://user-images.githubusercontent.com/21964794/236855560-447ea6bc-9fcf-40c0-9220-ed7c9678405a.png)
 
+When a successful connection is made, the version of the FLRig server will be displayed at the top next to **Status**.
 
 ![image](https://user-images.githubusercontent.com/21964794/236855641-6e9cbec4-6f05-4033-82b7-3d6c09a2bb87.png)
 
