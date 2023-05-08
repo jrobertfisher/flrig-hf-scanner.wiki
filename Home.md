@@ -1,6 +1,6 @@
 # Welcome to the flrig-hf-scanner wiki!
 
-Usage## 
+## Usage
 [embed youtube video]
 
 ## Setup
@@ -17,7 +17,7 @@ When a successful connection is made, the version of the FLRig server will be di
 
 ![image](https://user-images.githubusercontent.com/21964794/236855641-6e9cbec4-6f05-4033-82b7-3d6c09a2bb87.png)
 
-##Operations
+## Operations
 
 Once the connection is made, select the band you wish to scan, using the Bands buttons.
 
