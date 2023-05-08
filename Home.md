@@ -31,7 +31,7 @@ Notice, changing the bands will also change the mode from lower side-band (LSB) 
 
 ![image](https://user-images.githubusercontent.com/21964794/236855970-c26d0295-8e8c-4a69-ae24-aa59b2abfa52.png)
 
-![image](https://user-images.githubusercontent.com/21964794/236856154-2b7f3bad-8536-4a57-bdd4-0c04e0cc166a.png)
+Use the dB Sensitivity slider to tune when the scanner will stop on a detected conversation. Lower numbers will increase sensitivity (scans will stop often), and higher numbers will decrease sensitivity (scans will stop less often).
 
 ![image](https://user-images.githubusercontent.com/21964794/236856212-25021460-f6c9-4f9e-8326-6435066e3b95.png)
 
