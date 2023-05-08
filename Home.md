@@ -1,6 +1,6 @@
 # FLRig HF Scanner wiki
 ## Code Demo
-[!![Youtube 2023-05-08 130328](https://user-images.githubusercontent.com/21964794/236898118-401852c0-4c71-4c07-880e-2505aefb20db.jpg)](https://youtu.be/N-Tmk0ro_xg)
+[![YouTube Video Link](https://user-images.githubusercontent.com/21964794/236898118-401852c0-4c71-4c07-880e-2505aefb20db.jpg)](https://youtu.be/N-Tmk0ro_xg)
 
 ## Setup
 
