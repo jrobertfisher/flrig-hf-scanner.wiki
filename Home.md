@@ -19,7 +19,7 @@ When a successful connection is made, the version of the FLRig server will be di
 
 ## Operations
 
-Once the connection is made, select the band you wish to scan, using the Bands buttons.
+Once a connection is established, select the band you wish to scan, using the Bands buttons.
 
 ![image](https://user-images.githubusercontent.com/21964794/236858518-b5b26386-d1d1-4a7a-9d2c-9db7a887ca28.png)
 
