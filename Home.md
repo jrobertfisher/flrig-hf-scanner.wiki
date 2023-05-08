@@ -9,7 +9,10 @@ On initial launch FLRig HF Scanner needs to be connected to an FLRig Server. Ent
 
 ![image](https://user-images.githubusercontent.com/21964794/236855210-f1b25f05-4f25-4410-8204-40cea93dbfc6.png)
 
+Check the FLRig configuration to find the correct port number (12345 by default).
+
 ![image](https://user-images.githubusercontent.com/21964794/236855560-447ea6bc-9fcf-40c0-9220-ed7c9678405a.png)
+
 
 ![image](https://user-images.githubusercontent.com/21964794/236855641-6e9cbec4-6f05-4033-82b7-3d6c09a2bb87.png)
 
