@@ -23,9 +23,11 @@ Once a connection is established, select the band you wish to scan, using the Ba
 
 ![image](https://user-images.githubusercontent.com/21964794/236858518-b5b26386-d1d1-4a7a-9d2c-9db7a887ca28.png)
 
-The band will change on the radio and FLrig if everything is configured correctly.
+The band buttons will change the frequency on the radio and FLrig. Ensure FLrig is configured correctly and able to change the transceiver frequencies.
 
 ![image](https://user-images.githubusercontent.com/21964794/236855867-5cf03b7f-1cfe-4b1a-b5a1-31b3fdc9c48d.png)
+
+Notice, changing the bands will also change the mode from lower side-band (LSB) to upper side-band (USB) for the frequency.
 
 ![image](https://user-images.githubusercontent.com/21964794/236855970-c26d0295-8e8c-4a69-ae24-aa59b2abfa52.png)
 
