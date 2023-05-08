@@ -1,9 +1,11 @@
 # Welcome to the flrig-hf-scanner wiki!
 
-Usage
+Usage## 
 [embed youtube video]
 
-Launch
+## Launch
+
+On initial launch FLRig HF Scanner needs to be connected to an FLRig Server. Enter the hostname/IP address and port number, then press **Connect**.
 ![image](https://user-images.githubusercontent.com/21964794/236855210-f1b25f05-4f25-4410-8204-40cea93dbfc6.png)
 
 ![image](https://user-images.githubusercontent.com/21964794/236855560-447ea6bc-9fcf-40c0-9220-ed7c9678405a.png)
