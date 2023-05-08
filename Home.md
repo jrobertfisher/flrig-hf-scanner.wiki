@@ -17,6 +17,14 @@ When a successful connection is made, the version of the FLRig server will be di
 
 ![image](https://user-images.githubusercontent.com/21964794/236855641-6e9cbec4-6f05-4033-82b7-3d6c09a2bb87.png)
 
+##Operations
+
+Once the connection is made, select the band you wish to scan, using the Bands buttons.
+
+![image](https://user-images.githubusercontent.com/21964794/236858518-b5b26386-d1d1-4a7a-9d2c-9db7a887ca28.png)
+
+The band will change on the radio and FLrig if everything is configured correctly.
+
 ![image](https://user-images.githubusercontent.com/21964794/236855867-5cf03b7f-1cfe-4b1a-b5a1-31b3fdc9c48d.png)
 
 ![image](https://user-images.githubusercontent.com/21964794/236855970-c26d0295-8e8c-4a69-ae24-aa59b2abfa52.png)
