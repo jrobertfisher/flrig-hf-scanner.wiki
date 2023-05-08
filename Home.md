@@ -3,7 +3,7 @@
 Usage## 
 [embed youtube video]
 
-## Launch
+## Setup
 
 On initial launch FLRig HF Scanner needs to be connected to an FLRig Server. Enter the hostname/IP address and port number, then press **Connect**.
 
