@@ -9,7 +9,7 @@ In contrast, scanner.py's command-line interface connects to an FLRig server run
 
 Overall, both programs provide different interfaces to interact with the same FLRig functionality, with scanner-gui.py offering a more user-friendly GUI interface, while scanner.py provides a lightweight command-line interface.
 
-Code:https://github.com/jrobertfisher/flrig-hf-scanner
+Code: https://github.com/jrobertfisher/flrig-hf-scanner
 
 ## Code Demo
 [![YouTube Video Link](https://user-images.githubusercontent.com/21964794/236898118-401852c0-4c71-4c07-880e-2505aefb20db.jpg)](https://youtu.be/N-Tmk0ro_xg)
