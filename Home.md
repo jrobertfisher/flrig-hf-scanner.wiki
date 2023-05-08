@@ -1,4 +1,14 @@
 # FLRig HF Scanner wiki
+An HF scanner that interfaces with FLRig to automate frequency scanning for phone QSOs.
+
+Both scanner-gui.py and scanner.py are programs that interact with FLRig to control radio transceivers via XML-RPC for QSO scanning. scanner-gui.py provides a GUI interface, while scanner.py is a command-line interface.
+
+scanner-gui.py's GUI interface includes several functions to set the transceiver's frequency to different bands, using threading to run functions in the background. It connects to an FLRig server using a configurable hostname and port number, and sets the transceiver's mode, bandwidth, and initial frequency according to the selected band. Additionally, scanner-gui.py allows the user to adjust the scan's sensitivity to a specific dB and the step size of the scan in 100 Hz increments from 100 to 1000 Hz.
+
+In contrast, scanner.py's command-line interface connects to an FLRig server running on the localhost:12345. It queries the user to set the band or uses the current frequency to select the mode, start, and end frequency, within the limits of General Class ham radio operators. If the current frequency or the user input doesn't match the supported bands, the program exits with an error message. The band limits and step size define the scanning configuration, with sensitivity set to 20 by default.
+
+Overall, both programs provide different interfaces to interact with the same FLRig functionality, with scanner-gui.py offering a more user-friendly GUI interface, while scanner.py provides a lightweight command-line interface.
+
 ## Code Demo
 [![YouTube Video Link](https://user-images.githubusercontent.com/21964794/236898118-401852c0-4c71-4c07-880e-2505aefb20db.jpg)](https://youtu.be/N-Tmk0ro_xg)
 
