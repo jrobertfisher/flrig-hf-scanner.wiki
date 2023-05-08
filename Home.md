@@ -1,0 +1,25 @@
+# Welcome to the flrig-hf-scanner wiki!
+
+Usage
+[embed youtube video]
+
+Launch
+![image](https://user-images.githubusercontent.com/21964794/236855210-f1b25f05-4f25-4410-8204-40cea93dbfc6.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236855560-447ea6bc-9fcf-40c0-9220-ed7c9678405a.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236855641-6e9cbec4-6f05-4033-82b7-3d6c09a2bb87.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236855867-5cf03b7f-1cfe-4b1a-b5a1-31b3fdc9c48d.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236855970-c26d0295-8e8c-4a69-ae24-aa59b2abfa52.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236856154-2b7f3bad-8536-4a57-bdd4-0c04e0cc166a.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236856212-25021460-f6c9-4f9e-8326-6435066e3b95.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236856349-f0b8211b-a5f5-4cbe-ac6a-3245dbe6c663.png)
+
+![image](https://user-images.githubusercontent.com/21964794/236856625-6143f1a4-d79e-42b7-9072-8c4b80dfbc53.png)
+
+
