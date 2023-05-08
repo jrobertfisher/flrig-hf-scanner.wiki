@@ -1,7 +1,11 @@
 # Welcome to the flrig-hf-scanner wiki!
 
 ## Demo
-<iframe width="560" height="315" src="https://www.youtube.com/embed/N-Tmk0ro_xg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![image](https://user-images.githubusercontent.com/21964794/236865102-283d87f7-428e-4d1c-88df-950413b1e970.png)](https://youtu.be/N-Tmk0ro_xg)
+
+
+
+
 
 ## Setup
 
